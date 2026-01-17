@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MajuJaya Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loading">
+  <div class="spinner"></div>
+  <p>Loading...</p>
+</div>
+
+<header class="navbar">
+  <div class="logo">Maju<span>Jaya</span></div>
+  <nav id="nav">
+    <a onclick="scrollToId('home')">Home</a>
+    <a onclick="scrollToId('about')">About</a>
+    <a onclick="scrollToId('services')">Services</a>
+    <a onclick="scrollToId('team')">Team</a>
+    <a onclick="scrollToId('portfolio')">Portfolio</a>
+    <a onclick="scrollToId('contact')">Contact</a>
+    <button onclick="toggleDark()">🌙</button>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Kami Bangun <span>Solusi Digital</span></h1>
+  <p>Website • Aplikasi • Sistem Digital Modern</p>
+  <div class="hero-btn">
+    <button onclick="scrollToId('services')">Explore</button>
+    <button class="outline" onclick="scrollToId('contact')">Contact</button>
+  </div>
+</section>
+
+<section class="stats fade">
+  <div><h2 data-count="150">0</h2><p>Projects</p></div>
+  <div><h2 data-count="80">0</h2><p>Clients</p></div>
+  <div><h2 data-count="10">0</h2><p>Years</p></div>
+</section>
+
+<section id="about" class="section fade">
+  <h2>Tentang Kami</h2>
+  <p>
+    MajuJaya Digital adalah software house yang berfokus
+    pada pengembangan website, aplikasi, dan solusi digital
+    untuk bisnis modern.
+  </p>
+</section>
+
+<section id="services" class="section fade">
+<h2>Layanan Kami</h2>
+<div class="cards">
+  <div class="card">🌐<h3>Web Development</h3><p>Company profile, landing page</p></div>
+  <div class="card">📱<h3>Mobile App</h3><p>Android & iOS</p></div>
+  <div class="card">🎨<h3>UI / UX</h3><p>Design modern</p></div>
+  <div class="card">🧠<h3>IT Consulting</h3><p>Solusi bisnis</p></div>
+</div>
+</section>
+
+<section id="team" class="section fade">
+<h2>Tim Profesional</h2>
+<div class="team-box">
+  <div class="member"><div class="avatar">👨‍💻</div><h4>Arlot</h4><p>Frontend</p></div>
+  <div class="member"><div class="avatar">👩‍💻</div><h4>Karina</h4><p>Backend</p></div>
+  <div class="member"><div class="avatar">👨‍💼</div><h4>Yuzhong</h4><p>Project Manager</p></div>
+</div>
+</section>
+
+<section id="portfolio" class="section fade">
+<h2>Portfolio</h2>
+<div class="filter">
+  <button onclick="filterProject('all')">All</button>
+  <button onclick="filterProject('web')">Web</button>
+  <button onclick="filterProject('app')">App</button>
+</div>
+<div class="projects">
+  <div class="project web">Company Website</div>
+  <div class="project app">Mobile App</div>
+  <div class="project web">Landing Page</div>
+</div>
+</section>
+
+<section id="contact" class="section fade">
+<h2>Hubungi Kami</h2>
+<form onsubmit="return sendForm()">
+  <input id="name" placeholder="Nama">
+  <input id="email" placeholder="Email">
+  <textarea id="msg" placeholder="Pesan"></textarea>
+  <button>Kirim Pesan</button>
+</form>
+</section>
+
+<footer>
+  <p>© 2026 MajuJaya Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
